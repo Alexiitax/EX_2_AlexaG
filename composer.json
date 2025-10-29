@@ -1,0 +1,16 @@
+{
+    "name": "alexagotseva/pc",
+    "description": "Componentes claro/oscuro",
+    "autoload": {
+        "psr-4": {
+            "Alexagotseva\\Pc\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alexiitax",
+            "email": "alexiita.ull@gmail.com"
+        }
+    ],
+    "require": {}
+}
